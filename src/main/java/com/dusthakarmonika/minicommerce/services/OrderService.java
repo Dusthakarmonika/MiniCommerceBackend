@@ -8,8 +8,9 @@ import com.dusthakarmonika.minicommerce.model.CartItem;
 import com.dusthakarmonika.minicommerce.model.OrderItems;
 import com.dusthakarmonika.minicommerce.Exception.CartNotFoundException;
 import com.dusthakarmonika.minicommerce.repository.CartItemRepository;
-import com.dusthakarmonika.minicommerce.DTO.CreateOrderRequest;
 import com.dusthakarmonika.minicommerce.Exception.InsufficientStockException;
+import com.dusthakarmonika.minicommerce.dto.CreateOrderRequest;
+
 import java.util.List;
 import java.util.ArrayList;
 import com.dusthakarmonika.minicommerce.model.Customer;

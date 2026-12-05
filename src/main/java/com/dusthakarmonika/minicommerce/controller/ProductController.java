@@ -9,13 +9,14 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.PathVariable;
 import com.dusthakarmonika.minicommerce.Exception.ProductNotFoundException;
+import com.dusthakarmonika.minicommerce.dto.UpdateStockRequest;
+
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import java.util.List;
 import jakarta.validation.Valid;
-import com.dusthakarmonika.minicommerce.DTO.UpdateStockRequest;
 
 @RestController
 public class ProductController {

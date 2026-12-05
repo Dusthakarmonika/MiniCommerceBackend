@@ -1,4 +1,4 @@
-package com.dusthakarmonika.minicommerce.DTO;
+package com.dusthakarmonika.minicommerce.dto;
 import java.util.List;
 import java.util.ArrayList;
 

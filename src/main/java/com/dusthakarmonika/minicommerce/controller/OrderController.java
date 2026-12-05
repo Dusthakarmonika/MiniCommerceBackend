@@ -3,10 +3,11 @@ import org.springframework.web.bind.annotation.RestController;
 import com.dusthakarmonika.minicommerce.services.OrderService;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
-import com.dusthakarmonika.minicommerce.DTO.CreateOrderRequest;
+
 import com.dusthakarmonika.minicommerce.model.Order;
 import com.dusthakarmonika.minicommerce.Exception.CartNotFoundException;
 import com.dusthakarmonika.minicommerce.Exception.InsufficientStockException;
+import com.dusthakarmonika.minicommerce.dto.CreateOrderRequest;
 
 @RestController
 public class OrderController {

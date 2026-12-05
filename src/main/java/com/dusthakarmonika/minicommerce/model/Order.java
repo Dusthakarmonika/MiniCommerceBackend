@@ -34,6 +34,9 @@ public class Order {
     this.items = items;
     this.totalAmount = totalAmount;
     }
+    public Order(){
+        
+    }
 
     public Customer getCustomer(){
         return customer;

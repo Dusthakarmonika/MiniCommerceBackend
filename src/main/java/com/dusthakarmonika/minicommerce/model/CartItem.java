@@ -53,6 +53,9 @@ public class CartItem {
     public int getCartItemId(){
         return cartItemId;
     }
+    public void setCartItemId(int cartItemId){
+        this.cartItemId = cartItemId;
+    }
     public String toString(){
         return "  CatItemId : "  + cartItemId +
                 "\n Product : " + Product.getProductName() +
