@@ -36,7 +36,9 @@ public class UsersService {
             userRepository.save(user);
             response.setStatus(UserRegistrationStatus.SUCCESS);
             response.setMessage("User registered successfully");
-    }
+            response.setUsername(user.getUserName());
+            response.setEmail(user.getEmail());
+        }
     return response;
     }
 }

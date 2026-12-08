@@ -10,12 +10,12 @@ public class Users {
 @Id
 @GeneratedValue(strategy = GenerationType.IDENTITY)
 private Long id;
-private String username;
+private String userName;
 private String password;
 private String email;
 
-public Users(String username, String password, String email) {
-    this.username = username;
+public Users(String userName, String password, String email) {
+    this.userName = userName;
     this.password = password;
     this.email = email;
 }
@@ -24,11 +24,11 @@ public Users() {
 
 }
 
-  public String getUsername() {
-    return username;
+  public String getUserName() {
+    return userName;
   }
-  public void setUsername(String username) {
-    this.username = username;
+  public void setUsername(String userName) {
+    this.userName = userName;
   }
   public String getPassword() {
     return password;
