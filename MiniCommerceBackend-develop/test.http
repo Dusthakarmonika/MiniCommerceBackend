@@ -1,0 +1,11 @@
+### Add Product
+
+POST http://127.0.0.1:8080/products
+Content-Type: application/json
+
+{
+  "productID": 1,
+  "productName": "Laptop",
+  "price": 50000,
+  "stock": 10
+}
